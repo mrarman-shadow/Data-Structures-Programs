@@ -1,0 +1,13 @@
+# Compiled C programs
+*.exe
+*.out
+*.o
+
+# Debug files
+*.pdb
+
+# Temporary files
+*.tmp
+
+# VS Code settings
+.vscode/
